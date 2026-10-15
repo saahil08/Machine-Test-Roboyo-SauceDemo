@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Accepted usernames are…",
+  "Type": "Element",
+  "Id": "FjSoVnND6E6yJzY41eTLaQ",
+  "Reference": "6-4nMp_Xe0Wt-07meUjixg/FjSoVnND6E6yJzY41eTLaQ",
+  "ParentRef": "6-4nMp_Xe0Wt-07meUjixg/BzANI33aDU2vEMqjkRmhyg",
+  "Created": "2026-10-06T11:43:16.3448279Z",
+  "Updated": "2026-10-06T11:43:16.3448279Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lIV38qxYP0i61GLAZ5BNgQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="saucedemo.com" DesignTimeRectangle="294, 498, 390, 207" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_credentials' tag='DIV' /&gt;" Guid="e3278931-9ae2-47f7-8c9a-8308ea513dd0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Swag Labs' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7cd6253f4b9ebea86ed09747505c15fc.jpg" xmlns="">08fJw_23eHkGSmnD9iLGleA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="--5I2poWhUGwplPh3MfEoA" Reference="6-4nMp_Xe0Wt-07meUjixg/FjSoVnND6E6yJzY41eTLaQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="saucedemo.com" DesignTimeRectangle="294, 498, 390, 207" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_credentials' tag='DIV' visibleinnertext='Accepted usernames are:&amp;#xA;standard_user&amp;#xA;locked_out_user&amp;#xA;problem_user&amp;#xA;performance_glitch_user&amp;#xA;error_user&amp;#xA;visual_user&amp;#xA;' /&gt;" Guid="0bfc1143-5ada-40c4-bc13-0a8b81ffd291" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Swag Labs' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="66de2a82742638777c1cdc9b656b9a0d.jpg" xmlns="">00pdMJXAACUqq0TfKeMPuwQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
